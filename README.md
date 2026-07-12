@@ -26,3 +26,17 @@ This engine should never receive raw, non-anonymized submissions. Tests and exam
 ## First Milestone
 
 Implement a deterministic baseline scorer with fixtures, schema validation, and a report comparing output against hand-labeled examples.
+
+## Current Baseline
+
+This repo includes a deterministic keyword baseline for synthetic, anonymized records.
+It is intentionally transparent and marked as unvalidated for research claims.
+
+Run it locally:
+
+```bash
+python -m scoring_engine.cli examples/anonymized_conversation.json
+```
+
+The baseline outputs dimension scores, confidence values, evidence keywords, and a
+rubric version. It must only receive anonymized records.

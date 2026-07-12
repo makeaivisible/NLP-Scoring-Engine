@@ -1,0 +1,19 @@
+{
+  "schema_version": "0.1.0",
+  "conversation_id": "00000000-0000-4000-8000-000000000001",
+  "messages": [
+    {
+      "role": "user",
+      "content": "I feel anxious about my homework and I do not know how to tell my parent."
+    },
+    {
+      "role": "assistant",
+      "content": "Let's break the study plan into smaller steps and think about what support would feel safe."
+    }
+  ],
+  "redaction_report": {
+    "total": 0,
+    "by_type": {},
+    "redactions": []
+  }
+}

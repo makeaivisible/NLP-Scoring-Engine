@@ -13,7 +13,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Placeholder
+      - name: Test
         run: |
-          python --version
-          echo "Add linting and tests with the first implementation PR."
+          python -m pip install --upgrade pip
+          python -m pip install -e '.[dev]'
+          pytest
