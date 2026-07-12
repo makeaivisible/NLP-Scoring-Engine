@@ -1,0 +1,11 @@
+[project]
+name = "makeaivisible-scoring-engine"
+version = "0.1.0"
+description = "Deterministic baseline scorer for anonymized Make AI Visible records."
+requires-python = ">=3.12"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
