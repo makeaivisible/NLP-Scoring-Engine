@@ -40,3 +40,8 @@ python -m scoring_engine.cli examples/anonymized_conversation.json
 
 The baseline outputs dimension scores, confidence values, evidence keywords, and a
 rubric version. It must only receive anonymized records.
+
+## Developer Notes
+
+- [scoring_engine/README.md](scoring_engine/README.md) explains the scorer package.
+- [examples/README.md](examples/README.md) explains the synthetic scoring fixture.
